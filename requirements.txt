@@ -1,0 +1,13 @@
+# Core Machine Learning Libraries
+tensorflow>=2.15.0
+keras>=3.0.0
+
+# Data Manipulation & Numerical Operations
+numpy>=1.23.5
+
+# Visualization
+matplotlib>=3.7.1
+seaborn>=0.12.2
+
+# Evaluation Metrics
+scikit-learn>=1.2.2
